@@ -5,8 +5,8 @@ self.addEventListener('push', (e) => {
   const title = d.title || 'MaintainMax'
   e.waitUntil(self.registration.showNotification(title, {
     body: d.body || '',
-    icon: 'icon.svg',
-    badge: 'icon.svg',
+    icon: 'icon-192.png',
+    badge: 'favicon.png',
     tag: d.tag || undefined,
     renotify: !!d.urgent,
     requireInteraction: !!d.urgent,
