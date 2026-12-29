@@ -93,7 +93,7 @@
     </style>
     <link id="f-ms" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0&display=block" />
     <link id="f-cairo" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" />
-    <script type="module" crossorigin src="./a/BoeoOuzO.js"></script>
+    <script type="module" crossorigin src="./a/C3bC1Xku.js"></script>
     <link rel="stylesheet" crossorigin href="./a/Dg2tLgqp.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
@@ -101,7 +101,9 @@
     <script>
 (function(){
   var phone = window.matchMedia && matchMedia('(max-width: 860px)').matches, ar = localStorage.getItem('mm_lang') !== 'en';
-  if (!phone || !ar) { window.__mmSplashDone = 1; return; }
+  // the opening screens (logo + certificates, then the year's top 3) are off: Elsayed asked to open straight to the app (29-Dec).
+  // They come back only on a device where localStorage mm_intro = '1'.
+  if (!phone || !ar || localStorage.getItem('mm_intro') !== '1') { window.__mmSplashDone = 1; return; }
   // each company's own logo; the certificates and "GSH Maintenance · CMMS" are Giza's (the app saves this after it loads)
   var cfg = {}; try { cfg = JSON.parse(localStorage.getItem('mmSplash') || '{}') || {}; } catch(e){}
   var GSH = !!cfg.gsh, LOGO = GSH ? 'splash/gsh-logo.png' : (cfg.logo || 'logo-full.png');
