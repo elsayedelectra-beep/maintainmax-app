@@ -9,7 +9,8 @@ self.addEventListener('push', (e) => {
     icon: 'icon-192.png',
     badge: 'favicon.png',
     tag: d.tag || undefined,
-    renotify: !!d.urgent,
+    renotify: !!d.tag,   // a new one with the same tag rings again
+    silent: false,
     requireInteraction: !!d.urgent,
     vibrate: d.urgent ? [400, 150, 400, 150, 800] : [200],
     dir: 'rtl',
